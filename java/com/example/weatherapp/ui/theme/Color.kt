@@ -1,0 +1,10 @@
+package com.example.weatherapp.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+val Blue200 = Color(0xFF90CAF9)
+val Blue500 = Color(0xFF2196F3)
+val Blue700 = Color(0xFF1976D2)
+val Teal200 = Color(0xFF80DEEA)
+val Teal700 = Color(0xFF0097A7)
+val Purple200 = Color(0xFFCE93D8)
