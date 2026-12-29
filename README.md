@@ -1,4 +1,4 @@
-# ☀️ Weather App
+# Weather App
 
 A real-time weather app built with Jetpack Compose. Pulls live data from OpenWeatherMap, shows current conditions + 5-day forecast, and caches the last result for offline use.
 
@@ -40,7 +40,7 @@ Built this to get more comfortable with Compose, Retrofit, and Room working toge
 ## Project Structure
 
 ```
-app/src/main/java/com/example/weatherapp/
+java/com/example/weatherapp/
 ├── WeatherApp.kt                  # Application class, manual DI setup
 ├── MainActivity.kt
 ├── data/
